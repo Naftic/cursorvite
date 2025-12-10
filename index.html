@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тетрис</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="game-container">
+        <h1>ТЕТРИС</h1>
+        <div class="game-wrapper">
+          <div class="game-info">
+            <div class="info-panel">
+              <h2>Следующая фигура</h2>
+              <canvas id="nextCanvas" width="120" height="120"></canvas>
+            </div>
+            <div class="info-panel">
+              <h2>Статистика</h2>
+              <div class="stat">
+                <label>Счет:</label>
+                <span id="score">0</span>
+              </div>
+              <div class="stat">
+                <label>Линии:</label>
+                <span id="lines">0</span>
+              </div>
+              <div class="stat">
+                <label>Уровень:</label>
+                <span id="level">1</span>
+              </div>
+            </div>
+            <div class="info-panel">
+              <h2>Управление</h2>
+              <div class="controls">
+                <div>← → Движение</div>
+                <div>↓ Ускорение</div>
+                <div>↑ Поворот</div>
+                <div>ПРОБЕЛ Падение</div>
+                <div>P Пауза</div>
+              </div>
+            </div>
+          </div>
+          <div class="game-board">
+            <canvas id="gameCanvas" width="300" height="600"></canvas>
+            <div id="message" class="message"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
